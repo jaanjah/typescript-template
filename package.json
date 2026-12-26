@@ -4,7 +4,7 @@
   "private": true,
   "description": "Template repository to start off a TypeScript project",
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "bun --watch src/main.ts",
     "start": "bun src/main.ts",
@@ -29,7 +29,7 @@
   "trustedDependencies": [],
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "typescript": "7.0.2"
